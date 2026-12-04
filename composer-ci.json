@@ -48,6 +48,7 @@
     "friendsofphp/php-cs-fixer": "^3.76",
     "guzzlehttp/guzzle": "^7.8|^8.0",
     "infection/infection": "^0.32",
+    "msstc4php/phpstan-rules": "^0.2",
     "msstc4symfony/sql-labeller": "^1.0",
     "phpstan/extension-installer": "^1.4",
     "phpstan/phpstan": "^2.1",
