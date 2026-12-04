@@ -16,12 +16,6 @@
     "profiling"
   ],
   "prefer-stable": true,
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/msstc4symfony/sql-labeller"
-    }
-  ],
   "autoload": {
     "psr-4": {
       "Msstc4Symfony\\ProfilingBundle\\": "src/"

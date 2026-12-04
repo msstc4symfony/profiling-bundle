@@ -22,18 +22,13 @@ Symfony 8.x needs PHP 8.4; on PHP 8.2 and 8.3 Composer installs Symfony 7.4.
 
 ## Installation
 
-The package is not on Packagist yet, so register its GitHub repository first:
-
 ```sh
-composer config repositories.msstc4symfony-profiling vcs https://github.com/msstc4symfony/profiling-bundle
 composer require msstc4symfony/profiling-bundle
 ```
 
-`auto_spans.dbal` also needs `msstc4symfony/sql-labeller`, likewise only on GitHub (Composer does not read the
-repositories of a dependency):
+`auto_spans.dbal` also needs `msstc4symfony/sql-labeller`:
 
 ```sh
-composer config repositories.msstc4symfony-sql-labeller vcs https://github.com/msstc4symfony/sql-labeller
 composer require msstc4symfony/sql-labeller
 ```
 
